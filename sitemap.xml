@@ -1,22 +1,17 @@
-
 <?xml version="1.0" encoding="utf-8" standalone="yes"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
   xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
-    <loc>/about/</loc>
+    <loc>https://example.org/categories/black-and-white/</loc>
   </url><url>
-    <loc>/categories/black-and-white/</loc>
+    <loc>https://example.org/categories/wildlife/</loc>
   </url><url>
-    <loc>/categories/</loc>
+    <loc>https://example.org/categories/film/</loc>
   </url><url>
-    <loc>/categories/color/</loc>
+    <loc>https://example.org/categories/color/</loc>
   </url><url>
-    <loc>/categories/film/</loc>
+    <loc>https://example.org/about/</loc>
   </url><url>
-    <loc>/</loc>
-  </url><url>
-    <loc>/tags/</loc>
-  </url><url>
-    <loc>/categories/wildlife/</loc>
+    <loc>https://example.org/</loc>
   </url>
 </urlset>
